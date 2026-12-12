@@ -1,5 +1,18 @@
 # Predicting Loan Defaults for Nigerian Borrowers
 
+## Table of contents
+
+ - [The question](Thequestion)
+ - [Data](Date)
+ - [What I Did](WhatIDid)
+ - [Results](Results)
+ - [What I learned](WhatIlearned)
+ - [Limitations](Limitations)
+ - [Files](Files)
+ - [Tools](Tools)
+ - [Author](Author)
+
+
 I built a model that predicts which loans are likely to default using a borrower's loan terms, repayment history and personal details.
 
 ## The question
@@ -21,7 +34,8 @@ Six files from a Nigerian loan default challenge: current loans (train and test)
 8. Tested both on the held-back loans
 9. Predicted the 1,450 test loans
 
-## Results (on the 874 held-back loans)
+## Results 
+#(on the 874 held-back loans)
 | Model | AUC |
 |---|---|
 | Logistic regression | 0.73 |
@@ -36,13 +50,13 @@ At a 0.5 cut-off, the random forest caught about 55% of the loans that really de
 - Accuracy alone would mislead here. A model that called every loan Good would be right 78% of the time and catch no defaulters.
 - The scores are best used to rank loans by risk, not as exact chances of default.
 
-## Limits
+## Limitations
 - All loans come from one month, and there is no income data.
 - The model misses nearly half of real defaulters at this cut-off. A lender could trade that off against turning away good borrowers.
 
 ## Files
-- `loan_default_model.ipynb`: the full notebook, with notes at each step
-- `my_predictions.csv`: risk score and Good/Bad flag for the 1,450 test loans
+- [loan_default_model.ipynb](loan_default_model.ipynb): the full notebook, with notes at each step
+- [my_predictions.csv](my_predictions.csv): risk score and Good/Bad flag for the 1,450 test loans
 
 ## Tools
 Python (pandas, scikit-learn), Jupyter
